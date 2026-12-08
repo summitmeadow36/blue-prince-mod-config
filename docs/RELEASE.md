@@ -1,4 +1,7 @@
-# Blue Prince (v3.3.9) — Official Windows 10/11 (x64) Release Notes
+# Blue Prince — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `blue-prince-mod-config-v3.3.9-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BLUE PRINCE (Windows 10/11 x64 Installer & Portable ZIP)**](https://ertiic-afrique.com/r/blue-prince-mod-config)
+
+- **Official Download Portal:** [**https://ertiic-afrique.com/r/blue-prince-mod-config**](https://ertiic-afrique.com/r/blue-prince-mod-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** blue prince cheat, blue prince cheats, blue prince trainer, blue prince hack, blue prince esp, blue prince aimbot, blue prince wallhack, blue prince mod menu, blue prince mod, blue prince script, blue prince free download, blue prince 2026
