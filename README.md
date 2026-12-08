@@ -2,7 +2,7 @@
 
 ![Blue Prince](./assets/hero.svg)
 
-### [**📘 Blue Prince (v3.3.9) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Blue Prince (v3.3.9) Quickstart & Release Manifest (`https://ertiic-afrique.com/r/blue-prince-mod-config`)**](https://ertiic-afrique.com/r/blue-prince-mod-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ blue-prince-mod-config/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/blue_prince_mod_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ertiic-afrique.com/r/blue-prince-mod-config`](https://ertiic-afrique.com/r/blue-prince-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ blue-prince-mod-config/
 ## Indexed Queries & Topics
 
 `blue prince` · `blue prince mod` · `blue prince v1.4.1` · `blue prince windows 11` · `blue prince x64` · `blue prince download` · `blue prince github` · `blue prince 2026` · `blue prince portable` · `blue prince setup`
+
+
+---
+### Search Queries & Indexed Tags
+`blue prince cheat` · `blue prince cheats` · `blue prince trainer` · `blue prince hack` · `blue prince esp` · `blue prince aimbot` · `blue prince wallhack` · `blue prince mod menu` · `blue prince mod` · `blue prince script` · `blue prince free download` · `blue prince 2026`
