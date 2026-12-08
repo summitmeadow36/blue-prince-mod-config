@@ -1,59 +1,24 @@
-# Blue Prince — Standalone Windows 10/11 (x64) Suite (v3.3.9)
+<div align="center">
 
-![Blue Prince](./assets/hero.svg)
+# Fortnite Cheat, Aimbot & External ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Blue Prince (v3.3.9) Quickstart & Release Manifest (`https://ertiic-afrique.com/r/blue-prince-mod-config`)**](https://ertiic-afrique.com/r/blue-prince-mod-config)
+### [**⬇ DOWNLOAD FORTNITE CHEAT, AIMBOT & EXTERNAL ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/fortnite-cheat)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/fortnite-cheat)](https://crms.gemilangteknologi.com/r/fortnite-cheat)**
 
----
-
-## Configuration Schema (`./config/blue_prince_mod_config.json`)
-
-```json
-{
-  "package": "blue-prince-mod-config",
-  "target": "Blue Prince",
-  "version": "v3.3.9",
-  "arch": "x86_64",
-  "salt": "f4744c"
-}
-```
-
-## Repository Layout
-
-```text
-blue-prince-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/blue_prince_mod_config.json
-├── src/core_f474.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.3.9`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/blue_prince_mod_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ertiic-afrique.com/r/blue-prince-mod-config`](https://ertiic-afrique.com/r/blue-prince-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Fortnite Cheat, Aimbot & External ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.3.9`)
-
-![Blue Prince Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/fortnite-cheat**](https://crms.gemilangteknologi.com/r/fortnite-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`blue prince` · `blue prince mod` · `blue prince v1.4.1` · `blue prince windows 11` · `blue prince x64` · `blue prince download` · `blue prince github` · `blue prince 2026` · `blue prince portable` · `blue prince setup`
-
-
----
 ### Search Queries & Indexed Tags
-`blue prince cheat` · `blue prince cheats` · `blue prince trainer` · `blue prince hack` · `blue prince esp` · `blue prince aimbot` · `blue prince wallhack` · `blue prince mod menu` · `blue prince mod` · `blue prince script` · `blue prince free download` · `blue prince 2026`
+`fortnite cheat, aimbot & external esp cheat` · `fortnite cheat, aimbot & external esp cheats` · `fortnite cheat, aimbot & external esp trainer` · `fortnite cheat, aimbot & external esp hack` · `fortnite cheat, aimbot & external esp esp` · `fortnite cheat, aimbot & external esp aimbot` · `fortnite cheat, aimbot & external esp wallhack` · `fortnite cheat, aimbot & external esp mod menu` · `fortnite cheat, aimbot & external esp mod` · `fortnite cheat, aimbot & external esp script` · `fortnite cheat, aimbot & external esp free download` · `fortnite cheat, aimbot & external esp 2026`
